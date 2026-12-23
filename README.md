@@ -1,9 +1,6 @@
 # ResettableStacks
 
-[![Build Status](https://github.com/SciML/ResettableStacks.jl/workflows/CI/badge.svg)](https://github.com/SciML/ResettableStacks.jl/actions?query=workflow%3ACI)
-
-[![ResettableStacks](http://pkg.julialang.org/badges/ResettableStacks_0.5.svg)](http://pkg.julialang.org/?pkg=ResettableStacks)
-[![ResettableStacks](http://pkg.julialang.org/badges/ResettableStacks_0.6.svg)](http://pkg.julialang.org/?pkg=ResettableStacks)
+[![Build Status](https://github.com/SciML/ResettableStacks.jl/actions/workflows/Tests.yml/badge.svg)](https://github.com/SciML/ResettableStacks.jl/actions/workflows/Tests.yml)
 
 A ResettableStack is a stack implementation which has a `reset!` function which
 will "reset" the stack, allowing it to write over its previous data. This
